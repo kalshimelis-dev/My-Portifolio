@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+img{
+    max-width: 100%;
+}
+header{
+    background-color: black;
+    padding: 10px;
+}
+.icons ul{
+    display: flex;
+    justify-content: space-between;
+}
+.icons{
+    margin:0 150px;
+}
+.icons a{
+    color: white;
+    opacity: 0.8;
+    font-size: 18px;
+}
+.icons a:hover{
+    opacity: 1;
+}
+ul li a img{
+    width: 18px;
+}
+.biphone11{
+    padding: 5%;
+    background-image: url("./images-used/home/iphone11-pro-bg.jpg");
+    background-size: 100% 100%;
+}
+.airphone {
+    color: white;
+    background-color: black;
+    padding-bottom: 10px;
+    text-align: center;
+    padding:35px;
+    height: 578px;
+    margin-left: -2000px;
+    margin-top: -50px;
+}
+.Airpods .tags
+{
+    padding-bottom: 10px;
+}
+.airphone img{
+    width: 200px;
+    height: 300px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+.all{
+    padding-bottom: 15%;
+    text-align: center ;
+}
+a{
+    text-decoration: none;
+}
+.alls{
+    margin-top: 20px;
+    text-align:center;
+}
+.labtop img{
+    display: block;
+    margin: auto;
+}
+.title{
+    font-size: 40px;
+    font-weight:bolder;
+}
+.texts{
+    color: white;
+}
+.sub{
+    font-size: 30px;
+}
+.low{
+    font-size: 20px;
+}
+.phones{
+    background-image: url("./images-used/home/iphone11-bg.jpg");
+   background-size: 100% 100%;
+    padding: 5%;
+    text-align: center;
+    padding-bottom: 20%;
+}
+.watch{
+    background-image: url("./images-used/home/watch-series-5.jpg");
+    background-size: 100% 100%;
+    padding-bottom: 10px;
+    text-align: center;
+    width: 10975px;
+    margin-right: 20px;
+    height:425px;
+    padding-top: 30px;
+}
+.card{
+    background-image: url("./images-used/home/apple-card.jpg");
+    background-size: 100% 100%;
+    padding-bottom: 275px;
+    text-align: center;
+    width: 10000px;
+    height: 130px;
+    padding-top: 60px;
+}
+.pandc{
+    display:flex;
+    justify-content:spacebetween;
+    margin-top: 15px;
+    margin-bottom: 65px;
+    
+}
+.ibaby{
+
+margin-top: 40px;
+}
+
+
+.baby{
+    background-image: url("./images-used/home/apple-tv-background.jpg");
+    background-size: 100% 100%;
+    /* background-position: 0% 50%; */
+    /* background-repeat: no-repeat; */
+    text-align: center;
+    width: 1070px;
+    margin-left:-200px;
+    height: 650px;
+    margin-top: -50px;
+    
+}
+.link{
+    text-align:center ;
+    margin-top: 220px;
+}
+.tags a::after {
+    content: ">";
+    font-weight:bolder;
+}
+.aandb{
+    display: flex;
+    justify-content: space-between;
+}
+.small{
+    font-size: 18px;
+    opacity: 0.5;
+}
+.big{
+    font-size: 25px;
+}
+.servant{
+margin-top: 200px;
+}
+.ipad{
+    background-image: url("./images-used/home/new-ipad.jpg");
+    background-size: 100% 100%;
+    width: 1700px;
+    height: 500px;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 29px;
+    margin-left: 90px;
+}
+.macandipad{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+.mbook{
+    text-align: center;
+    padding-top: 50px;
+    margin-left: 180px;
+    padding-bottom: 47px;
+}
+/* .macbook-pro{ 
+    padding-top: -80px;
+} */
+.MacBook{
+    padding-right: 100px;
+}
+.MacBook img{
+    padding-left: 112px;
+    width: 900px; 
+}
+footer{
+    padding-left: 200px;
+    padding-right: 200px;
+    font-size: 14px;
+    padding-top:25px ;
+    padding-bottom: 40px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.bottom{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+.bottom ul li{
+    list-style-type: none;
+    padding-bottom: 5px;
+}
+.bottom ul li a{
+    color: black;
+}
+.ftitle{
+    font-weight: bold;
+}
+.paragraph{
+    padding-bottom: 20px;
+}
+.fstitle{
+    padding-top: 20px;
+}
+.lastpara{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.foot{
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+.Fwords{
+    display: flex;
+    justify-content: space-between ;
+    color: black;
+}
+.Fwords a::after{
+    content: "|";
+    margin: 0 10px;
+    color: black;
+}
+.Fwords a{
+    color: black;
+    font-size: small;
+}
+.tags a{
+    margin-right: 20px;
+    font-size: 20px;
+    color: blue;
+}
+.tags a:hover{
+    opacity: 1;
+    color: black;
+}
+.tags{
+    padding-top: 10px;
+}
+.icon{
+    margin-bottom: 15px;
+}
+.biphone11 .tags{
+    padding-bottom: 70px;
+}
+.mphones .tags{
+    padding-bottom: 70px;
+}
+@media(max-width:1000px){
+    .icons{
+        margin:0;
+    }
+}
+@media(min-width:720px){
+    .icons{
+        margin:0 40px;
+    }
+}
+.airphone{
+    width: 50%;       /* or a fixed width like 600px */
+    height: 500px;    /* adjust height as needed */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }

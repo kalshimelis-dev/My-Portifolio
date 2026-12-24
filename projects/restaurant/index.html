@@ -1,0 +1,199 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Website</title>
+    <link rel="stylesheet" href="resturant.css">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>Restaurant</h2>
+            </div>
+            <ul class="navlinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Special Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <!-- Dropdown Menu -->
+                <li class="dropdown">
+                    <a href="#">More <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!--Home-->
+    <section id="home">
+        <div class="hero">
+            <h1>Welcome to Our Restaurant</h1>
+            <p>Delicious food made with love!</p>
+            <br><br>
+            <a href="#" class="cta-btn">Order Now</a>
+        </div>
+    </section>
+
+    <!--Menu-->
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+        <table>
+            <tbody><tr>
+                <th rowspan="2">Appetizers</th>
+                <td>Sambusa (Lentil or meat-filled pastry)</td>
+                <td>50ETB</td>
+            </tr>
+
+            <tr>
+                <td>Shiro (Chickpea stew with spices)</td>
+                <td>100ETB</td>
+            </tr>
+            <tr>
+                <th>GET Delicious food made with love!</th>
+            </tr>
+     
+            <tr>
+                <th rowspan="5">Main Dishes</th>
+            </tr>
+            <tr>
+                <td>Doro Wat (Spicy chicken stew with hard-boiled eggs)</td>
+                <td> 150ETB</td>
+
+            </tr>
+            <tr>
+                <td>Kitfo (Minced raw beef with spiced butter)</td>
+                <td>150ETB</td>
+
+            </tr>
+                
+                <tr>
+                    <td>Tibs (Stir-fried beef or lamb with vegetables)</td>
+                    <td>150ETB</td>
+                </tr>
+                <tr>
+                    <td>Injera with Wot (Teff flatbread with stew)</td>
+                    <td>150ETB</td>
+                </tr>
+                
+                
+            
+            <tr>
+                <td>Grilled Chicken</td>
+                <td>$14.99</td>
+            </tr>
+            <tr>
+                <th colspan="4" style="text-align:center;">Drinks</th>
+            </tr>
+            <tr>
+                
+                <th>Soft Drinks</th>
+               
+                <th>Alchols</th>
+                <th>Tradationals</th>
+            </tr>
+            <tr>
+                
+                <td>Coke</td>
+               
+                <td>Beer</td>
+                <td>T'ej </td>
+            </tr>
+            
+            <tr>
+                
+                <td>sprite</td>
+               
+                <td>wine</td>
+                <td>t'ela</td>
+            </tr>
+        </tbody></table>
+    </section>
+    <br><br>
+    <div class="seemore">
+    <a href="/projects/resturant/menu">See more <i class="fas fa-chevron-down"></i></a>
+</div>
+
+    <!-- Special Offers -->
+    <section id="offers">
+
+        <br><br>
+        <h2>Special Offers</h2>
+        <div class="gallery">
+            <div class="galleryitem">
+                <img src="img/burger.jpg" alt="Offer 1">
+                <br>
+                <p>Special Deal 200 - 760ETB</p>
+            </div>
+            <div class="galleryitem">
+                <img src="img/food.jpg" alt="Offer 2">
+                <br>
+                <p>Special Deal 180 - 556ETB</p>
+            </div>
+            <div class="galleryitem">
+                <img src="img/injera and lentil.webp" alt="Offer 2">
+                <br>
+                <p>Special Deal 90-600ETB</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+     <br><br>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <br><br>
+        <div class="formsvg">
+            <svg width="300" height="200">
+                <polygon points="100,10 40,198 190,78 10,78 160,198" style="fill:rgb(255, 81, 0);stroke:#00ff15;stroke-width:5;fill-rule:evenodd;"></polygon>
+              </svg>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required="">
+            <label for="phone">Phone</label>
+            <input type="phone" name="phone" id="phone" placeholder="Enter your phone number" required="">
+            <label for="email">Email:</label>
+
+            <input type="email" id="email" name="email" placeholder="Enter your email" required="">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" cols="20" rows="5" placeholder="Message....." required=""></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+    </div>
+        <br><br>
+        <hr>
+        <h2>Location</h2>
+        <div class="map">
+          Address:Bahir Dar,Ethiopia
+          <a href="https://maps.google.com">Visit map</a>
+
+        
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <ul class="footer-links">
+            <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+            <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+        </ul>
+        <p>© 2024 Restaurant. All rights reserved.</p>
+    </footer>
+
+
+
+
+</body></html>
